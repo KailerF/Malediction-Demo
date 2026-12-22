@@ -1,0 +1,72 @@
+{
+  "retrieved_utc": "2026-10-11",
+  "distribution": "Google Fonts official repository",
+  "fonts": [
+    {
+      "file": "UnifrakturCook/UnifrakturCook-Bold.ttf",
+      "name": "UnifrakturCook_Bold",
+      "legacy_size": 144,
+      "purpose": "Title and large headings",
+      "source_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/unifrakturcook/UnifrakturCook-Bold.ttf",
+      "bytes": 42688,
+      "sha256": "ea002fa9c65f1a612af100e00d87ab65f16381f450020ec3d021f3dbf79a6dcd",
+      "license": "SIL OFL 1.1",
+      "license_file": "K:\\game\\Malediction\\Assets\\Fonts\\UnifrakturCook\\OFL.txt",
+      "mapped_glyphs": 246,
+      "english_ascii_95_glyphs": "passed",
+      "punctuation": {
+        "U+2013": true,
+        "U+2014": true,
+        "U+2018": true,
+        "U+2019": true,
+        "U+201C": true,
+        "U+201D": true,
+        "U+2026": true
+      }
+    },
+    {
+      "file": "Almendra/Almendra-Regular.ttf",
+      "name": "Almendra_Regular",
+      "legacy_size": 64,
+      "purpose": "Readable UI, descriptions and subtitles",
+      "source_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/almendra/Almendra-Regular.ttf",
+      "bytes": 68684,
+      "sha256": "b127a6121209353b53da9ce73bf9d350f74190d8384c28ede179e4fb9440f946",
+      "license": "SIL OFL 1.1",
+      "license_file": "K:\\game\\Malediction\\Assets\\Fonts\\Almendra\\OFL.txt",
+      "mapped_glyphs": 358,
+      "english_ascii_95_glyphs": "passed",
+      "punctuation": {
+        "U+2013": true,
+        "U+2014": true,
+        "U+2018": true,
+        "U+2019": true,
+        "U+201C": true,
+        "U+201D": true,
+        "U+2026": true
+      }
+    },
+    {
+      "file": "Almendra/Almendra-Bold.ttf",
+      "name": "Almendra_Bold",
+      "legacy_size": 64,
+      "purpose": "Buttons and smaller headings",
+      "source_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/almendra/Almendra-Bold.ttf",
+      "bytes": 36624,
+      "sha256": "5895ef04d0d56c60083ec302e72db99b952b044ab2b440ee12283649b5edc971",
+      "license": "SIL OFL 1.1",
+      "license_file": "K:\\game\\Malediction\\Assets\\Fonts\\Almendra\\OFL.txt",
+      "mapped_glyphs": 236,
+      "english_ascii_95_glyphs": "passed",
+      "punctuation": {
+        "U+2013": true,
+        "U+2014": true,
+        "U+2018": true,
+        "U+2019": true,
+        "U+201C": true,
+        "U+201D": true,
+        "U+2026": true
+      }
+    }
+  ]
+}

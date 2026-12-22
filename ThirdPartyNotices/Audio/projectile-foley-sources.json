@@ -1,0 +1,165 @@
+{
+  "checkedUTC": "2026-10-12T12:50:55.568905+00:00",
+  "passed": true,
+  "status": "Source-ready; native import and actual playback verification pending",
+  "sourceListeningClaim": false,
+  "previous59WAVsUnchanged": true,
+  "libraryArchive": {
+    "path": "K:\\game\\Malediction\\Downloads\\Audio\\medieval_sfx_textures_1_of_2.7z",
+    "bytes": 89924031,
+    "sha256": "b5e2b2c86d811d983d15dbf8453df6a25275a2a0dc4e88e0dc5e1cb3046fd4ae"
+  },
+  "creatorLicensePages": [
+    {
+      "url": "https://opengameart.org/content/medieval-sound-effects-weapon-textures",
+      "file": "Assets\\Audio\\Source-Libraries\\StillNorth-WeaponTextures\\opengameart-primary-page.html",
+      "sha256": "b6c4133b630e912d22bdaa0f3f7f2772d8b9b9b08969485b5d9ec3ea8228aa79"
+    },
+    {
+      "url": "https://web.archive.org/web/20220331020630/https://www.stillnorthmedia.com/libraries",
+      "file": "Assets\\Audio\\Source-Libraries\\StillNorth-WeaponTextures\\creator-permission-archived.html",
+      "sha256": "2438a8c915fde99bf98162e6fa66053f32d4246a28b7545b7d5cc4585bf2dab5"
+    },
+    {
+      "creator": "Ali_6868",
+      "page": "https://freesound.org/people/Ali_6868/sounds/384912/",
+      "pageFile": "Assets\\Audio\\Source-Libraries\\ArrowImpact-Ali6868\\384912-primary-page.html",
+      "pageSHA256": "14903feb0ee2e8d8f3a3c5ddbd728eff69715fea447014cb4a8b10f7f3c612eb",
+      "downloadURL": "https://cdn.freesound.org/previews/384/384912_984733-hq.mp3",
+      "file": "Assets\\Audio\\Source-Libraries\\ArrowImpact-Ali6868\\384912-hq-preview.mp3",
+      "sha256": "24022db5927d28fc2e099fc0e83655c15cb5032e50313b026e804fcf8f1ee9e8",
+      "rightsBasis": "CC0-1.0 declared on exact primary creator page",
+      "sourceQuality": "Public high-quality MP3 preview of creator recording; not original lossless WAV",
+      "downloadedUTC": "2026-10-12T12:43:46.104405+00:00"
+    },
+    {
+      "creator": "Ali_6868",
+      "page": "https://freesound.org/people/Ali_6868/sounds/384911/",
+      "pageFile": "Assets\\Audio\\Source-Libraries\\ArrowImpact-Ali6868\\384911-primary-page.html",
+      "pageSHA256": "3f3c0b083716b6390c89ede5cbeb0057b3bf3a66076d3d31bd6648d7e3afb06f",
+      "downloadURL": "https://cdn.freesound.org/previews/384/384911_984733-hq.mp3",
+      "file": "Assets\\Audio\\Source-Libraries\\ArrowImpact-Ali6868\\384911-hq-preview.mp3",
+      "sha256": "7c5a0d544dff15bdb84a2c282c22fdf8da0b9aa4fab1abf0d6200902db750250",
+      "rightsBasis": "CC0-1.0 declared on exact primary creator page",
+      "sourceQuality": "Public high-quality MP3 preview of creator recording; not original lossless WAV",
+      "downloadedUTC": "2026-10-12T12:43:47.360604+00:00"
+    }
+  ],
+  "retainedSources": [
+    {
+      "file": "Assets\\Audio\\Source-Libraries\\StillNorth-WeaponTextures\\Crossbow Bolt Pass.wav",
+      "bytes": 1635460,
+      "sha256": "ac98202fddf710e0a503e8a86aca358845d4d51eb20d832bff3144655ffc8bb9"
+    },
+    {
+      "file": "Assets\\Audio\\Source-Libraries\\StillNorth-WeaponTextures\\Crossbow Lever Trigger.wav",
+      "bytes": 2884228,
+      "sha256": "607b6398e35d14d9c9633d047fa0dbf7e8e5a3ffee13bdeddc8dba41320c960a"
+    },
+    {
+      "file": "Assets\\Audio\\Source-Libraries\\StillNorth-WeaponTextures\\Crossbow Shoot.wav",
+      "bytes": 1821328,
+      "sha256": "d8c68f970540d73ab6fe2db5309166e6dd911876501a16bb4df43498247e19b2"
+    },
+    {
+      "file": "Assets\\Audio\\Source-Libraries\\StillNorth-WeaponTextures\\English Longbow Draw.wav",
+      "bytes": 16315012,
+      "sha256": "bba988c01dfe839aff995b6b05d8d432eeb339bd9761cf92be7321bc733f3bee"
+    },
+    {
+      "file": "Assets\\Audio\\Source-Libraries\\StillNorth-WeaponTextures\\English Longbow Shoot.wav",
+      "bytes": 2305156,
+      "sha256": "c25684ccdab3eb13f17a0ffa637fbd175659d092665f16c0bce8510d46c4fbee"
+    },
+    {
+      "file": "Assets\\Audio\\Source-Libraries\\ArrowImpact-Ali6868\\384911-hq-preview.mp3",
+      "bytes": 20738,
+      "sha256": "7c5a0d544dff15bdb84a2c282c22fdf8da0b9aa4fab1abf0d6200902db750250"
+    },
+    {
+      "file": "Assets\\Audio\\Source-Libraries\\ArrowImpact-Ali6868\\384912-hq-preview.mp3",
+      "bytes": 11791,
+      "sha256": "24022db5927d28fc2e099fc0e83655c15cb5032e50313b026e804fcf8f1ee9e8"
+    }
+  ],
+  "processing": "Trim a single recorded release; decode to mono; audible-band filter; resample to44100Hz; short endpoint fade; conservative level ceiling. Target contacts layer recorded arrow hits with quiet recorded body contact; no synthesized projectile sound. Original bytes retained.",
+  "qualityLimit": "Impact sources are public HQ MP3 previews of creator recordings; not claimed lossless original WAVs. Source provenance is not subjective realism/appeal acceptance.",
+  "assets": [
+    {
+      "id": "bow_release",
+      "file": "Assets/Audio/SFX/bow_release.wav",
+      "category": "SFX",
+      "seconds": 0.36,
+      "channels": 1,
+      "sample_rate": 44100,
+      "bits": 16,
+      "loop": false,
+      "peak_dbfs": -10.46,
+      "rms_dbfs": -35.72,
+      "notes": "Actual English longbow release recorded by Ben Jaszczak/Brian Nelson, Still North Media CC0. One isolated release from the retained 192kHz source; no synthetic twang.",
+      "file_bytes": 31796,
+      "sha256": "d34e155780035f971c8708e29e99486051815518dae3fb9aa1b1ada3915a3295",
+      "clipped_samples": 0,
+      "boundary_step_dbfs": -90.31,
+      "max20msRMSDBFS": -23.5,
+      "recommendedCallerGain": 0.65
+    },
+    {
+      "id": "crossbow_release",
+      "file": "Assets/Audio/SFX/crossbow_release.wav",
+      "category": "SFX",
+      "seconds": 0.36,
+      "channels": 1,
+      "sample_rate": 44100,
+      "bits": 16,
+      "loop": false,
+      "peak_dbfs": -10.46,
+      "rms_dbfs": -37.12,
+      "notes": "Actual crossbow release/trigger recorded by Ben Jaszczak/Brian Nelson, Still North Media CC0. One isolated release; no magical launch layer.",
+      "file_bytes": 31796,
+      "sha256": "263140c258b335e1fcef8dbfccc6b9c617a9ba5f5ae118ce8526f649282d1624",
+      "clipped_samples": 0,
+      "boundary_step_dbfs": -90.31,
+      "max20msRMSDBFS": -24.96,
+      "recommendedCallerGain": 0.65
+    },
+    {
+      "id": "arrow_impact",
+      "file": "Assets/Audio/SFX/arrow_impact.wav",
+      "category": "SFX",
+      "seconds": 0.34,
+      "channels": 1,
+      "sample_rate": 44100,
+      "bits": 16,
+      "loop": false,
+      "peak_dbfs": -10.82,
+      "rms_dbfs": -33.3,
+      "notes": "Actual recorded arrow hitting a target, Ali_6868 Arrow Impact 3 CC0, layered with quiet Kenney recorded soft-body contact. Uses retained public HQ MP3 preview, not an asserted original lossless WAV. Pre-impact flight/silence excluded so the contact begins at the visual Impact marker.",
+      "file_bytes": 30032,
+      "sha256": "59dc73ff05e95d16c00101f99ec6d06f35f51356342fd03a9f81d62c3f08c172",
+      "clipped_samples": 0,
+      "boundary_step_dbfs": -90.31,
+      "max20msRMSDBFS": -21.37,
+      "recommendedCallerGain": 0.65
+    },
+    {
+      "id": "bolt_impact",
+      "file": "Assets/Audio/SFX/bolt_impact.wav",
+      "category": "SFX",
+      "seconds": 0.4,
+      "channels": 1,
+      "sample_rate": 44100,
+      "bits": 16,
+      "loop": false,
+      "peak_dbfs": -12.09,
+      "rms_dbfs": -34.3,
+      "notes": "A distinct recorded arrow/crossbow target contact, Ali_6868 Arrow Impact 4 CC0, layered with recorded soft-body contact. Uses retained public HQ MP3 preview; a target recording, not a claim of injury or a separate metal bolt field recording.",
+      "file_bytes": 35324,
+      "sha256": "d3545623c48aa674cebd266905512721de212e3eec1d893898e8f3bc9584cdeb",
+      "clipped_samples": 0,
+      "boundary_step_dbfs": -90.31,
+      "max20msRMSDBFS": -21.68,
+      "recommendedCallerGain": 0.65
+    }
+  ]
+}

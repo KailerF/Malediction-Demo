@@ -1,0 +1,100 @@
+{
+  "project": "Malediction",
+  "verified_date": "2026-10-11",
+  "rights_basis": "The following creators' primary asset pages explicitly offer CC0 1.0. Optional credits are retained. These are third-party recorded sound sources edited and layered for the project, not claimed as recordings made by this project.",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "processing": "Decode to mono, trim long silence, gentle audible-band filtering, small material pitch adjustments, layered contact/room reflections, conservative PCM peak/RMS limits. Source originals remain on K:; used source SHA256 values are in foley-used-source-hashes.json.",
+  "sources": [
+    {
+      "id": "kenney-rpg",
+      "creator": "Kenney (Kenney Vleugels)",
+      "title": "RPG Audio",
+      "license": "CC0-1.0",
+      "primary_page": "https://kenney.nl/assets/rpg-audio",
+      "download_url": "https://kenney.nl/media/pages/assets/rpg-audio/8e99002d76-1677590336/kenney_rpg-audio.zip",
+      "original_archive": "Downloads/Audio/kenney_rpg-audio.zip",
+      "original_files": "Assets/Audio/Source-Libraries/Kenney-RPG-Audio/Audio",
+      "original_license": "Assets/Audio/Source-Libraries/Kenney-RPG-Audio/License.txt",
+      "use": "Cloth, leather, paper, knife movement, door and metal handling. The key pickup cue edits brief recorded metalClick and metalLatch layers; it does not use a door squeak or claim a field recording of actual keys."
+    },
+    {
+      "id": "kenney-impact",
+      "creator": "Kenney",
+      "title": "Impact Sounds",
+      "license": "CC0-1.0",
+      "primary_page": "https://kenney.nl/assets/impact-sounds",
+      "download_url": "https://kenney.nl/media/pages/assets/impact-sounds/87b4ddecda-1677589768/kenney_impact-sounds.zip",
+      "original_archive": "Downloads/Audio/kenney_impact-sounds.zip",
+      "original_files": "Assets/Audio/Source-Libraries/Kenney-Impact-Sounds/Audio",
+      "original_license": "Assets/Audio/Source-Libraries/Kenney-Impact-Sounds/License.txt",
+      "use": "Concrete footsteps, metal, wood, soft body contact, glass and stone stress."
+    },
+    {
+      "id": "caveboytup-creature",
+      "creator": "CaveboyTup",
+      "title": "Wolf Monster Sound",
+      "license": "CC0-1.0",
+      "primary_page": "https://opengameart.org/content/wolf-monster-sound",
+      "download_url": "https://opengameart.org/sites/default/files/wolf_monster_6.mp3",
+      "original_files": "Assets/Audio/Source-Libraries/Creature-CC0/wolf_monster_CaveboyTup.mp3",
+      "use": "Fantasy creature cry, made by its creator from a CC0 horse snort modified in Audacity. This is not represented as a real wolf recording."
+    },
+    {
+      "id": "darsycho-creature",
+      "creator": "Darsycho",
+      "title": "Monster snarls",
+      "license": "CC0-1.0",
+      "primary_page": "https://opengameart.org/content/monster-snarls",
+      "download_url": "https://opengameart.org/sites/default/files/monster-snarl-attack.ogg",
+      "original_files": "Assets/Audio/Source-Libraries/Creature-CC0/monster-snarl-attack_Darsycho.ogg",
+      "use": "Short excerpt of organic monster vocal texture, edited into the Unbound roar. Creator welcomes optional credit."
+    },
+    {
+      "id": "qubodup-body",
+      "creator": "qubodup",
+      "title": "40 wet towel club/pound/hit/attack sounds",
+      "license": "CC0-1.0",
+      "primary_page": "https://opengameart.org/content/40-wet-towel-clubpoundhitattack-sounds",
+      "download_url": "https://opengameart.org/sites/default/files/wet_towel_on_body.7z",
+      "original_archive": "Downloads/Audio/wet_towel_on_body.7z",
+      "original_files": "Assets/Audio/Source-Libraries/Wet-Towel-CC0/wet_towel_on_body",
+      "license_note": "The creator's current primary page explicitly offers CC0 and says to ignore the older conflicting TXT inside the archive. That historical TXT remains in the unchanged source archive; this project relies on the current creator declaration, verified 2026-10-11.",
+      "use": "Recorded wet-towel contact against a body, layered into short body, bite, claw and blood-contact accents. These are Foley recordings, not recordings of injuries."
+    },
+    {
+      "id": "qubodup-bottle",
+      "creator": "qubodup",
+      "title": "Liquid Bottle Drink Set",
+      "license": "CC0-1.0",
+      "primary_page": "https://opengameart.org/content/liquid-bottle-drink-set",
+      "download_url": "https://opengameart.org/sites/default/files/qubodup-bottle-and-drink-sounds.7z",
+      "original_archive": "Downloads/Audio/qubodup-bottle-and-drink-sounds.7z",
+      "original_files": "Assets/Audio/Source-Libraries/Bottle-CC0/qubodup-bottle-and-drink-sounds",
+      "use": "Recorded bottle opening, liquid slosh and swallowing, edited for guards' rum actions. The original prop was an iced-tea bottle."
+    },
+    {
+      "id": "stillnorth-medieval",
+      "creator": "Ben Jaszczak and Brian Nelson / Still North Media",
+      "title": "Medieval sound effects - Weapon Textures",
+      "license": "CC0-1.0",
+      "primary_page": "https://opengameart.org/content/medieval-sound-effects-weapon-textures",
+      "creator_permission_page": "https://web.archive.org/web/20220331020630/https://www.stillnorthmedia.com/libraries",
+      "original_archive": "Downloads/Audio/medieval_sfx_textures_1_of_2.7z",
+      "original_files": "Assets/Audio/Source-Libraries/StillNorth-WeaponTextures",
+      "use": "Recorded English longbow and crossbow release; exact take windows/source hashes in projectile-foley-sources.json."
+    },
+    {
+      "id": "ali6868-arrow-impact",
+      "creator": "Ali_6868",
+      "title": "Arrow Impact 3 and4",
+      "license": "CC0-1.0",
+      "primary_pages": [
+        "https://freesound.org/people/Ali_6868/sounds/384912/",
+        "https://freesound.org/people/Ali_6868/sounds/384911/"
+      ],
+      "original_files": "Assets/Audio/Source-Libraries/ArrowImpact-Ali6868",
+      "use": "Two recorded target contacts, decoded from public HQ previews and layered with recorded body contact. Preview MP3s are retained; not claimed original lossless WAVs."
+    }
+  ],
+  "other_audio": "Four original procedural music compositions and short reward chimes remain original project synthesis. Supernatural air textures are original filtered noise layered with recorded materials. Nineteen dialogue takes use AI Voice Generator presets with original project text and retained original PCM/MP3/service provenance; their provider terms are separate from the CC0 sound sources."
+}

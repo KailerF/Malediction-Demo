@@ -1,0 +1,37 @@
+MALEDICTION — RECORDED SOUND SOURCE CREDITS
+Verified against the creators' primary pages on 2026-10-11.
+
+Kenney / Kenney Vleugels — RPG Audio; Impact Sounds (CC0 1.0).
+https://kenney.nl/assets/rpg-audio
+https://kenney.nl/assets/impact-sounds
+Unchanged creator license files accompany these notices.
+
+CaveboyTup — Wolf Monster Sound (CC0 1.0).
+https://opengameart.org/content/wolf-monster-sound
+The creator made this fantasy cry from a CC0 horse snort, processed in Audacity.
+
+Darsycho — Monster snarls (CC0 1.0; optional credit retained).
+https://opengameart.org/content/monster-snarls
+
+qubodup — 40 wet towel club/pound/hit/attack sounds (CC0 1.0).
+https://opengameart.org/content/40-wet-towel-clubpoundhitattack-sounds
+The current creator page explicitly declares CC0 and supersedes the older
+conflicting TXT in its original 7z archive. The original archive is preserved.
+
+qubodup — Liquid Bottle Drink Set (CC0 1.0).
+https://opengameart.org/content/liquid-bottle-drink-set
+
+CC0 reference: https://creativecommons.org/publicdomain/zero/1.0/
+Source origins, download URLs and processing: foley-sources.json.
+Exact hashes of the original files used: foley-used-source-hashes.json.
+
+These recorded sources were trimmed, filtered, mixed and level-controlled for
+Malediction. Original music, designed atmospheric layers and reward chimes
+were composed/synthesized for the project. Generated dialogue remains subject
+to the AI Voice Generator provider's terms; it is not covered by this CC0 notice.
+
+RECORDED PROJECTILE FOLEY (added2026-10-12)
+Ben Jaszczak and Brian Nelson / Still North Media: recorded English longbow and crossbow releases. CC0-1.0 declaration: https://opengameart.org/content/medieval-sound-effects-weapon-textures
+Creator permission retained from: https://web.archive.org/web/20220331020630/https://www.stillnorthmedia.com/libraries
+Ali_6868: recorded Arrow Impact3 and4, CC0-1.0: https://freesound.org/people/Ali_6868/sounds/384912/ and https://freesound.org/people/Ali_6868/sounds/384911/
+Public HQ MP3 previews used for target contacts, layered with Kenney recorded soft contact; original lossless target recordings are not claimed. Exact downloaded sources, license-page hashes and processing are in Assets/Audio/projectile-foley-sources.json.
